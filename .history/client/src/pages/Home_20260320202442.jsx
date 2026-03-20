@@ -1,0 +1,24 @@
+import React from "react";
+import Carousel from "../components/Carousel";
+import ShopBy from "../components/ShopBy";
+import GenInfo, { Brands } from "../components/GenInfo";
+
+const Home = () => {
+  return (
+    <div className="max-w-screen-xl xs:w-[95vw] xs:max-w-[95vw] md:w-full mx-auto ">
+      <Carousel />
+      <GenInfo />
+      <Brands title="Top Brands" />
+      <Brands />
+        <Brands title="Best Sellers" />
+        <div className="prose prose-2xl">
+          <Brands title="Best Sellers" />
+        </div>
+          <ShopBy title="Top Rated" filter="topRated" />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Home;

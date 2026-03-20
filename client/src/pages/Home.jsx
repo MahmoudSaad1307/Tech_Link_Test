@@ -10,12 +10,13 @@ const Home = () => {
       <GenInfo />
       <Brands />
       <div className="md:w-full md:max-w-full xs:mx-2  sm:mx-auto ">
-        <div className="prose prose-2xl">
-          <ShopBy title="Best Sellers" filter="bestSellers" />
+        <div className="child:ring-white">
+          <Brands title="Best Seller"  />
         </div>
         <div className="child:ring-white">
-          <ShopBy title="Top Rated" filter="topRated" />
+          <Brands title="Top Brands"  />
         </div>
+        
       </div>
     </div>
   );
